@@ -85,11 +85,11 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   articles:
-    title: 'Articles'
+    title: 'Articles & Interviews'
   papers:
-    title: 'Seminar & Course Papers'
+    title: 'Seminar & Working Papers'
   essays:
-    title: 'Essays'
+    title: 'Essays & Cultural Commentary'
   film:
     title: 'Film Criticism'
   creative:
